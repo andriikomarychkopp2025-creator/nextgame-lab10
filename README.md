@@ -34,7 +34,7 @@ HTML5, Tailwind CSS (Play CDN), власні стилі CSS, JavaScript, Swiper,
 
 ## Live Demo
 
-- Vercel: _додати посилання після деплою_
+- Vercel: https://nextgame-lab10.vercel.app
 
 ## Автор
 
